@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { homeUrl } from '$lib/constants';
 	import type { LayoutData } from './$types';
 	import type { Snippet } from 'svelte';
@@ -15,14 +16,14 @@
 </svelte:head>
 
 <nav>
-	<a href="/" data-sveltekit-preload-data="hover">{homeUrl}</a>
+	<a href={resolve('/')} data-sveltekit-preload-data="hover">{homeUrl}</a>
 
 	<div class="sub-nav">
-		<a href="/projects" data-sveltekit-preload-data="hover">projects</a>
-		<a href="/favorites" data-sveltekit-preload-data="hover">favorites</a>
-		<a href="/blog" data-sveltekit-preload-data="hover">blog</a>
-		<a href="/gallery" data-sveltekit-preload-data="hover">gallery</a>
-		<a href="/recipes" data-sveltekit-preload-data="hover">recipes</a>
+		<a href={resolve('/projects')} data-sveltekit-preload-data="hover">projects</a>
+		<a href={resolve('/favorites')} data-sveltekit-preload-data="hover">favorites</a>
+		<a href={resolve('/blog')} data-sveltekit-preload-data="hover">blog</a>
+		<a href={resolve('/gallery')} data-sveltekit-preload-data="hover">gallery</a>
+		<a href={resolve('/recipes')} data-sveltekit-preload-data="hover">recipes</a>
 	</div>
 </nav>
 

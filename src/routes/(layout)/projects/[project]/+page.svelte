@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { pageTitle } from '$lib/utils';
 
 	let { data } = $props();
@@ -17,7 +18,7 @@
 <h1>{data.name}</h1>
 
 <p>
-	<a href="/projects">back</a>
+	<a href={resolve('/projects')}>back</a>
 </p>
 
 <div><b>Date of last activity (approx):</b> {formattedDate}</div>
@@ -27,11 +28,13 @@
 <div><b>Type:</b> {data.type}</div>
 
 {#if data.url}
-	<div><b>URL:</b> <a href={data.url} target="_blank">{data.url}</a></div>
+	<div><b>URL:</b> <a href={data.url} target="_blank" rel="external">{data.url}</a></div>
 {/if}
 
 {#if data.github}
-	<div><b>GitHub Repo:</b> <a href={data.github} target="_blank">{data.github}</a></div>
+	<div>
+		<b>GitHub Repo:</b> <a href={data.github} target="_blank" rel="external">{data.github}</a>
+	</div>
 {/if}
 
 <!-- :P -->
