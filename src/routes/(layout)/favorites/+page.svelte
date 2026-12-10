@@ -54,14 +54,11 @@
 
 <!-- <h2>Games</h2> -->
 
-<p>
-	These are some of my favorite media, be it games, books, movies, etc. I've limited myself to a top
-	3 in each category. They are ordered.
-</p>
+<p>These are some of my favorite media; they are ordered.</p>
 
 <Breakout>
 	<div class="shelves">
-		{#each media as collection}
+		{#each media as collection (collection.name)}
 			<Shelf {...collection} />
 		{/each}
 	</div>
