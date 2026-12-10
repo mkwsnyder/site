@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Project from '#lib/components/Project.svelte';
+	import Project from './Project.svelte';
 	import { pageTitle } from '#lib/utils.ts';
 	import { flip } from 'svelte/animate';
 	import { quartOut } from 'svelte/easing';

@@ -14,9 +14,10 @@
 	import BlockIcon from '#lib/components/icons/BlockIcon.svelte';
 	import WorkIcon from '#lib/components/icons/WorkIcon.svelte';
 	import StarIcon from '#lib/components/icons/StarIcon.svelte';
-	import Ribbon from '#lib/components/Ribbon.svelte';
-	import GodotIcon from './icons/GodotIcon.svelte';
-	import AsepriteIcon from './icons/AsepriteIcon.svelte';
+	import Ribbon from './Ribbon.svelte';
+	import GodotIcon from '#lib/components/icons/GodotIcon.svelte';
+	import AsepriteIcon from '#lib/components/icons/AsepriteIcon.svelte';
+	import { resolve } from '$app/paths';
 
 	interface Props {
 		name: string;
@@ -51,7 +52,11 @@
 </script>
 
 <div class="project {className}">
-	<a class="body" href={path} data-sveltekit-preload-data="hover">
+	<a
+		class="body"
+		href={resolve('/(layout)/projects/[project]', { project: path.split('/').pop()! })}
+		data-sveltekit-preload-data="hover"
+	>
 		<h2>{name}</h2>
 		<p class="description">{description}</p>
 	</a>
@@ -91,17 +96,17 @@
 		<!-- TODO: move this in a way I can wrap everything else in an a tag -->
 		<div>
 			{#if youtube}
-				<a href={youtube} target="_blank">
+				<a href={youtube} target="_blank" rel="external">
 					<YoutubeIcon alt="Video Link" />
 				</a>
 			{/if}
 			{#if github}
-				<a href={github} target="_blank">
+				<a href={github} target="_blank" rel="external">
 					<GithubIcon alt="Github Repo" />
 				</a>
 			{/if}
 			{#if url}
-				<a href={url} target="_blank">
+				<a href={url} target="_blank" rel="external">
 					<LinkIcon alt="Project Link" />
 				</a>
 			{/if}
