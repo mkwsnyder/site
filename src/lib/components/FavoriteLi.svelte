@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { FavoriteMeta } from '$lib/types';
+	import type { FavoriteMeta } from '#lib/types.ts';
 
 	interface Props {
 		favorite: FavoriteMeta;

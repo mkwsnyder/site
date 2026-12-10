@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { homeUrl } from '$lib/constants';
+	import { homeUrl } from '#lib/constants.ts';
 	import type { LayoutData } from './$types';
 	import type { Snippet } from 'svelte';
 	import { fly } from 'svelte/transition';
@@ -16,14 +16,18 @@
 </svelte:head>
 
 <nav>
-	<a href={resolve('/')} data-sveltekit-preload-data="hover">{homeUrl}</a>
+	<a href={resolve('')} data-sveltekit-preload-data="hover">{homeUrl}</a>
 
 	<div class="sub-nav">
-		<a href={resolve('/projects')} data-sveltekit-preload-data="hover">projects</a>
-		<a href={resolve('/favorites')} data-sveltekit-preload-data="hover">favorites</a>
-		<a href={resolve('/blog')} data-sveltekit-preload-data="hover">blog</a>
-		<a href={resolve('/gallery')} data-sveltekit-preload-data="hover">gallery</a>
-		<a href={resolve('/recipes')} data-sveltekit-preload-data="hover">recipes</a>
+		<a href={resolve('projects')} data-sveltekit-preload-data="hover">projects</a>
+
+		<a href={resolve('favorites')} data-sveltekit-preload-data="hover">favorites</a>
+
+		<a href={resolve('blog')} data-sveltekit-preload-data="hover">blog</a>
+
+		<a href={resolve('gallery')} data-sveltekit-preload-data="hover">gallery</a>
+
+		<a href={resolve('recipes')} data-sveltekit-preload-data="hover">recipes</a>
 	</div>
 </nav>
 

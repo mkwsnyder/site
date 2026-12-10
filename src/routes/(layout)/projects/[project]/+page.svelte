@@ -1,14 +1,16 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { pageTitle } from '$lib/utils';
+	import { pageTitle } from '#lib/utils.ts';
 
 	let { data } = $props();
 
-	const formattedDate = new Date(data.date).toLocaleDateString('en-US', {
-		month: 'long',
-		year: 'numeric',
-		timeZone: 'UTC',
-	});
+	const formattedDate = $derived(
+		new Date(data.date).toLocaleDateString('en-US', {
+			month: 'long',
+			year: 'numeric',
+			timeZone: 'UTC',
+		}),
+	);
 </script>
 
 <svelte:head>
@@ -16,10 +18,7 @@
 </svelte:head>
 
 <h1>{data.name}</h1>
-
-<p>
-	<a href={resolve('/projects')}>back</a>
-</p>
+<p><a href={resolve('projects')}>back</a></p>
 
 <div><b>Date of last activity (approx):</b> {formattedDate}</div>
 <div><b>Status:</b> {data.status}</div>
@@ -45,10 +44,6 @@
 </p>
 
 {@render data.content()}
+<p><i>More details to come later.</i></p>
 
-<p>
-	<i>More details to come later.</i>
-</p>
-
-<style>
-</style>
+<style></style>

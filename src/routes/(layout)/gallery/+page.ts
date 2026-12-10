@@ -1,5 +1,5 @@
-import type { GalleryMeta } from '$lib/types';
-import { fetchMarkdownPages } from '$lib/utils';
+import type { GalleryMeta } from '#lib/types.ts';
+import { fetchMarkdownPages } from '#lib/utils.ts';
 
 export async function load() {
 	const pages = await fetchMarkdownPages<GalleryMeta>('gallery', true);

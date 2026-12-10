@@ -1,4 +1,6 @@
-<script lang="ts"></script>
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
 
 <h1>WIP Portfolio Site</h1>
 <p>
@@ -7,3 +9,8 @@
 	or a theme at all for that matter), along with most information.
 </p>
 <p>Check back soon&trade; for a more "complete" version.</p>
+
+<p>
+	If you're a recruiter, take a looks at the <a href={resolve('projects')}>Projects page</a> to see work
+	I've done.
+</p>

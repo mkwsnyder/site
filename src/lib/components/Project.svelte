@@ -1,20 +1,20 @@
 <script lang="ts">
-	import SvelteIcon from '$lib/components/icons/SvelteIcon.svelte';
-	import TypeScriptIcon from '$lib/components/icons/TypeScriptIcon.svelte';
-	import ReactIcon from '$lib/components/icons/ReactIcon.svelte';
-	import NextJSIcon from '$lib/components/icons/NextJSIcon.svelte';
-	import PythonIcon from '$lib/components/icons/PythonIcon.svelte';
-	import LinkIcon from '$lib/components/icons/LinkIcon.svelte';
-	import YoutubeIcon from '$lib/components/icons/YoutubeIcon.svelte';
-	import GithubIcon from '$lib/components/icons/GithubIcon.svelte';
-	import ThreeJSLogo from '$lib/components/icons/ThreeJSLogo.svelte';
-	import JavaScriptLogo from '$lib/components/icons/JavaScriptLogo.svelte';
-	import ReleasedIcon from '$lib/components/icons/ReleasedIcon.svelte';
-	import ConstructionIcon from '$lib/components/icons/ConstructionIcon.svelte';
-	import BlockIcon from '$lib/components/icons/BlockIcon.svelte';
-	import WorkIcon from '$lib/components/icons/WorkIcon.svelte';
-	import StarIcon from '$lib/components/icons/StarIcon.svelte';
-	import Ribbon from '$lib/components/Ribbon.svelte';
+	import SvelteIcon from '#lib/components/icons/SvelteIcon.svelte';
+	import TypeScriptIcon from '#lib/components/icons/TypeScriptIcon.svelte';
+	import ReactIcon from '#lib/components/icons/ReactIcon.svelte';
+	import NextJSIcon from '#lib/components/icons/NextJSIcon.svelte';
+	import PythonIcon from '#lib/components/icons/PythonIcon.svelte';
+	import LinkIcon from '#lib/components/icons/LinkIcon.svelte';
+	import YoutubeIcon from '#lib/components/icons/YoutubeIcon.svelte';
+	import GithubIcon from '#lib/components/icons/GithubIcon.svelte';
+	import ThreeJSLogo from '#lib/components/icons/ThreeJSLogo.svelte';
+	import JavaScriptLogo from '#lib/components/icons/JavaScriptLogo.svelte';
+	import ReleasedIcon from '#lib/components/icons/ReleasedIcon.svelte';
+	import ConstructionIcon from '#lib/components/icons/ConstructionIcon.svelte';
+	import BlockIcon from '#lib/components/icons/BlockIcon.svelte';
+	import WorkIcon from '#lib/components/icons/WorkIcon.svelte';
+	import StarIcon from '#lib/components/icons/StarIcon.svelte';
+	import Ribbon from '#lib/components/Ribbon.svelte';
 	import GodotIcon from './icons/GodotIcon.svelte';
 	import AsepriteIcon from './icons/AsepriteIcon.svelte';
 

@@ -1,6 +1,6 @@
 ---
 name: This Website
-date: 2025-09-11
+date: 2026-12-10
 url: https://rainrain.dev
 github: https://github.com/mkwsnyder/site
 description: Where you are right now! It's *very* much not done yet.
@@ -12,7 +12,7 @@ type: Personal
 ---
 
 <!--<script lang="ts">
-	import AsepriteIcon from '$lib/components/icons/AsepriteIcon.svelte';
+	import AsepriteIcon from '#lib/components/icons/AsepriteIcon.svelte';
 	import Aggietime from './aggietime.md';
 </script>
 

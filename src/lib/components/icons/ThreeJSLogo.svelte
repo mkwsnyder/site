@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { type IconProps, iconSize } from '$lib/icon';
+	import { type IconProps, iconSize } from '#lib/icon.ts';
 
 	let { alt = 'Three.js Logo', size, ...rest }: IconProps = $props();
 	const { width, height } = $derived(iconSize(size));

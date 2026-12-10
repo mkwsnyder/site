@@ -1,6 +1,5 @@
-import type { Project } from '$lib/types';
-import { fetchMarkdownPages } from '$lib/utils';
-import { json } from '@sveltejs/kit';
+import type { Project } from '#lib/types.ts';
+import { fetchMarkdownPages } from '#lib/utils.ts';
 
 export const GET = async () => {
 	const allProjects = await fetchMarkdownPages<Project>('projects');
@@ -9,5 +8,5 @@ export const GET = async () => {
 		return Date.parse(b.date) - Date.parse(a.date);
 	});
 
-	return json(sortedProjects);
+	return Response.json(sortedProjects);
 };

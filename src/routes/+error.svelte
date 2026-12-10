@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
+	import { SvelteSet } from 'svelte/reactivity';
 	import { slide } from 'svelte/transition';
 
 	let index = $state(0);
-	const timers = new Set<number>();
+	const timers = new SvelteSet<number>();
 	let cheater = $state(false);
 	let cheatedBefore = $state(false);
 	// let startTime = $state(Date.now());
@@ -245,9 +246,10 @@
 				<div transition:slide={{ axis: 'y', duration: 1000 }}>
 					<p>This page intentionally left blank.</p>
 
-					{#each messages as message, i}
+					{#each messages as message, i (message)}
 						{#if index > i}
 							<p transition:slide={{ axis: 'y' }}>
+								<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 								{@html message.message}
 							</p>
 						{/if}

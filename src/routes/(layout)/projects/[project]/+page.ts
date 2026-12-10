@@ -1,4 +1,4 @@
-import { fetchMarkdownPage } from '$lib/utils';
+import { fetchMarkdownPage } from '#lib/utils.ts';
 
 export async function load({ params }) {
 	const { default: content, metadata } = await fetchMarkdownPage('projects', params.project);

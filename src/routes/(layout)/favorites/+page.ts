@@ -1,5 +1,5 @@
-import type { FavoriteMeta } from '$lib/types.js';
-import { fetchMarkdownPages } from '$lib/utils';
+import type { FavoriteMeta } from '#lib/types.ts';
+import { fetchMarkdownPages } from '#lib/utils.ts';
 
 async function category(name: string) {
 	const pages = await fetchMarkdownPages<FavoriteMeta>(`favorites/${name}`, true);

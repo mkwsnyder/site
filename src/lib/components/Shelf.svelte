@@ -1,10 +1,8 @@
 <script lang="ts">
-	import type { FavoriteMeta } from '$lib/types';
-	import type { Snippet } from 'svelte';
-	import FavoriteLi from './FavoriteLi.svelte';
-	import { fade, fly, slide } from 'svelte/transition';
+	import type { FavoriteMeta } from '#lib/types.ts';
+	import { fly } from 'svelte/transition';
 	import FavoriteContent from './FavoriteContent.svelte';
-	import { quintOut } from 'svelte/easing';
+	import FavoriteLi from './FavoriteLi.svelte';
 
 	interface Props {
 		name: string;

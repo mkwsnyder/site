@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { type IconProps, iconSize } from '$lib/icon';
+	import { type IconProps, iconSize } from '#lib/icon.ts';
 
 	let { alt = 'Godot Logo', size, ...rest }: IconProps = $props();
 	const { width, height } = $derived(iconSize(size));
@@ -39,5 +39,5 @@
 		d="m0 0c0-7.994 6.477-14.473 14.471-14.473C22.473-14.473 28.95-7.994 28.95.0s-6.477 14.479-14.479 14.479C6.477 14.479.0 7.994.0.0"
 		fill="#414042"
 		transform="matrix(4.162611 0 0 -4.162611 656.64056 532.537071)"
-	/></svg
->
+	/>
+</svg>

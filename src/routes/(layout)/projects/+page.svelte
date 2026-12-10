@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Project from '$lib/components/Project.svelte';
-	import { pageTitle } from '$lib/utils';
+	import Project from '#lib/components/Project.svelte';
+	import { pageTitle } from '#lib/utils.ts';
 	import { flip } from 'svelte/animate';
 	import { quartOut } from 'svelte/easing';
 	import { fly } from 'svelte/transition';
@@ -69,7 +69,7 @@
 			All
 		</label>
 
-		{#each typeOptions as type}
+		{#each typeOptions as type (type)}
 			<label>
 				<input type="radio" bind:group={filterTypes} value={type} />
 				{type}
@@ -87,7 +87,7 @@
 			All
 		</label>
 
-		{#each statusOptions as type}
+		{#each statusOptions as type (type)}
 			<label>
 				<input type="radio" bind:group={filterStatus} value={type} />
 				{type}
@@ -99,15 +99,15 @@
 		<span>Project Tools</span>
 	</div>
 	<div class="input-group">
-		{#each toolOptions as type}
+		{#each toolOptions as type (type)}
 			<label>
 				<input type="checkbox" bind:group={filterTools} value={type} />
 				{type}
 			</label>
 		{/each}
-		<button onclick={() => (filterTools = [])} disabled={filterTools.length === 0}
-			>Reset Tools</button
-		>
+		<button onclick={() => (filterTools = [])} disabled={filterTools.length === 0}>
+			Reset Tools
+		</button>
 	</div>
 </div>
 

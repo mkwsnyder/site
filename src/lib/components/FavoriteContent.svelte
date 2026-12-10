@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { FavoriteMeta } from '$lib/types';
+	import type { FavoriteMeta } from '#lib/types.ts';
 	import LinkIcon from './icons/LinkIcon.svelte';
 
 	let { name, description, creator, year, link, placement, image, content }: FavoriteMeta =

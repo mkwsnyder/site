@@ -1,8 +1,7 @@
 export const prerender = true; // this shouldn't be necessary, and yet here we are
 
-import type { FavoriteMeta } from '$lib/types';
-import { fetchMarkdownPages } from '$lib/utils';
-import { json } from '@sveltejs/kit';
+import type { FavoriteMeta } from '#lib/types.ts';
+import { fetchMarkdownPages } from '#lib/utils.ts';
 
 export const GET = async () => {
 	const games = await fetchMarkdownPages<FavoriteMeta>('favorites/games');
@@ -34,5 +33,10 @@ export const GET = async () => {
 		})
 		.map((show) => ({ ...show, path: show.path.replace('/shows', '') }));
 
-	return json({ games: sortedGames, books: sortedBooks, movies: sortedMovies, shows: sortedShows });
+	return Response.json({
+		games: sortedGames,
+		books: sortedBooks,
+		movies: sortedMovies,
+		shows: sortedShows,
+	});
 };

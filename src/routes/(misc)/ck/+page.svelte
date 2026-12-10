@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { pageTitle } from '$lib/utils';
+	import { pageTitle } from '#lib/utils.ts';
 	import { fly } from 'svelte/transition';
 
 	let paused = $state(true);
