@@ -1,6 +1,8 @@
 ---
 name: Mistborn
-description: woag. 2
+creator: Brandon Sanderson
+year: 2006
+description: ...
 placement: 2
-image: /images/favorites/books/mistborn.jpg
+image: https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupTqiovHjVEzsWjlk3RXMthAFq7O1KvGauBmSC
 ---

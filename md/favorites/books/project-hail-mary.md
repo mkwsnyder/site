@@ -1,6 +1,8 @@
 ---
 name: Project Hail Mary
-description: woag. 2
+creator: Andy Weir
+year: 2021
+description: ...
 placement: 1
-image: /images/favorites/books/project-hail-mary.jpg
+image: https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupMEwPbapbKLEUHzsxf4r0lp1BT5qWaCRZkGAv
 ---

@@ -1,10 +1,9 @@
 ---
 name: 'NieR: Automata'
-description: woag. 2
+creator: Square Enix, PlatinumGames Inc.
+year: 2017
+description: ...
 placement: 3
-image: /images/favorites/games/nier-automata.jpg
+image: https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXuphVNxoA1bLid2VEpISXo3uKTD0HcwsxBJlNr1
+link: https://store.steampowered.com/app/524220
 ---
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

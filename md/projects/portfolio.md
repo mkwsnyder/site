@@ -12,12 +12,7 @@ type: Personal
 ---
 
 <!--<script lang="ts">
-	import AsepriteIcon from '#lib/components/icons/AsepriteIcon.svelte';
-	import Aggietime from './aggietime.md';
-</script>
+	import Breakout from '#lib/components/breakout/Breakout.svelte';
+</script>-->
 
-<AsepriteIcon />
-
-<Aggietime />-->
-
-<!--<GithubIcon />-->
+<!--<Breakout>Test</Breakout>-->

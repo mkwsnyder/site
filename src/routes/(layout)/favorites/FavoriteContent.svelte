@@ -25,7 +25,11 @@
 	</div>
 </div>
 
-{@render content()}
+<div class="temp-bg">
+	{@render content()}
+
+	<p class="italic">Review pending.</p>
+</div>
 
 <style>
 	.metadata {
@@ -52,5 +56,11 @@
 
 	.bold {
 		font-weight: bold;
+	}
+
+	.temp-bg {
+		background: rgba(0, 0, 0, 0.2);
+		padding: 1rem;
+		border-radius: 0.25rem;
 	}
 </style>

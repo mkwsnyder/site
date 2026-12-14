@@ -1,8 +1,9 @@
 ---
 name: Outer Wilds
-description: woag. 2
+creator: Mobius Digital
+year: 2019
+description: ...
 placement: 1
-image: /images/favorites/games/outer-wilds.jpg
+image: https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupl9EoLMgJqby62neDIXRl4Hgu1o5ZWKc9fiML
+link: https://store.steampowered.com/app/753640
 ---
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
