@@ -93,3 +93,35 @@ h6 {
 .italic {
 	font-style: italic;
 }
+
+main {
+	view-transition-name: main;
+}
+
+::view-transition-old(main) {
+	animation: 150ms ease-out both slide-out;
+}
+::view-transition-new(main) {
+	animation: 150ms ease-out 150ms both slide-in;
+}
+
+@keyframes slide-out {
+	to {
+		opacity: 0;
+		transform: translateX(20px);
+	}
+}
+@keyframes slide-in {
+	from {
+		opacity: 0;
+		transform: translateX(-20px);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
+}

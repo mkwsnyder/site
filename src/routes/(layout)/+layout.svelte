@@ -1,45 +1,54 @@
 <script lang="ts">
-	import { resolve } from '$app/paths';
 	import { homeUrl } from '#lib/constants.ts';
-	import type { LayoutData } from './$types';
-	import type { Snippet } from 'svelte';
-	import { fly } from 'svelte/transition';
+	import { pageTitle } from '#lib/utils.ts';
+	import { onNavigate } from '$app/navigation';
+	import { resolve } from '$app/paths';
 
-	let { data, children }: { data: LayoutData; children: Snippet } = $props();
+	let { children } = $props();
 
-	const duration = 150;
-	const distance = 20;
+	// const duration = 150;
+	// const distance = 20;
+
+	onNavigate((navigation) => {
+		if (!document.startViewTransition) return; // unsupported browsers just navigate normally
+
+		return new Promise((resolve) => {
+			document.startViewTransition(async () => {
+				resolve();
+				await navigation.complete;
+			});
+		});
+	});
 </script>
 
 <svelte:head>
-	<title>{homeUrl}</title>
+	<title>{pageTitle([])}</title>
 </svelte:head>
 
 <nav>
-	<a href={resolve('')} data-sveltekit-preload-data="hover">{homeUrl}</a>
+	<a href={resolve('')}>{homeUrl}</a>
 
 	<div class="sub-nav">
-		<a href={resolve('projects')} data-sveltekit-preload-data="hover">projects</a>
+		<a href={resolve('projects')}>projects</a>
 
-		<a href={resolve('favorites')} data-sveltekit-preload-data="hover">favorites</a>
+		<a href={resolve('favorites')}>favorites</a>
 
-		<a href={resolve('blog')} data-sveltekit-preload-data="hover">blog</a>
+		<a href={resolve('blog')}>blog</a>
 
-		<!-- <a href={resolve('gallery')} data-sveltekit-preload-data="hover">gallery</a> -->
+		<a href={resolve('gallery')}>gallery</a>
 
-		<a href={resolve('recipes')} data-sveltekit-preload-data="hover">recipes</a>
+		<a href={resolve('recipes')}>recipes</a>
 	</div>
 </nav>
 
-{#key data.currentRoute}
-	<main
-		class="content-grid"
-		in:fly={{ duration, delay: duration, x: -distance }}
-		out:fly={{ duration, x: distance }}
-	>
-		{@render children()}
-	</main>
-{/key}
+<!-- {#key data.currentRoute} -->
+<main class="content-grid">
+	<!-- in:fly={{ duration, delay: duration, x: -distance }} -->
+	<!-- out:fly={{ duration, x: distance }} -->
+	{@render children()}
+</main>
+
+<!-- {/key} -->
 
 <!--<div class="hide">-->
 <!--	<div id="test">-->
