@@ -1,6 +1,6 @@
 ---
 name: 'NieR: Automata'
-creator: Square Enix, PlatinumGames Inc.
+creator: PlatinumGames Inc.
 year: 2017
 description: ...
 placement: 3
