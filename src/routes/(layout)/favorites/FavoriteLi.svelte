@@ -26,7 +26,7 @@
 <div>
 	<!-- <a href={path}>{name}</a> -->
 	<div class="pointer" {onclick} {onkeydown} role="button" tabindex="0">
-		<img alt={name} src={image} />
+		<img class="max-w-full" alt={name} src={image} />
 	</div>
 
 	<!-- {@render content()} -->
