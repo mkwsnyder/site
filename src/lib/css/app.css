@@ -6,10 +6,33 @@ html {
 	color: #dfdada;
 
 	/* temp font settings */
-	font-family: 'Inter', sans-serif;
-	line-height: 1.5;
+	/*font-family: 'Inter', sans-serif;
+	line-height: 1.5;*/
+	font-family: 'Noto Serif Georgian', serif;
 
 	interpolate-size: allow-keywords;
+}
+
+.inter {
+	font-family: 'Inter', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 500;
+	font-style: normal;
+}
+
+.georgian {
+	font-family: 'Noto Serif Georgian', serif;
+	font-optical-sizing: auto;
+	font-weight: 500;
+	font-style: normal;
+	font-variation-settings: 'wdth' 100;
+}
+
+.caveat {
+	font-family: 'Caveat', cursive;
+	font-optical-sizing: auto;
+	font-weight: 500;
+	font-style: normal;
 }
 
 /* for page transitions */
@@ -34,6 +57,17 @@ h4,
 h5,
 h6 {
 	margin-bottom: 0.75em;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+button,
+input {
+	font-family: 'Inter', sans-serif;
 }
 
 /* layout magic */
@@ -94,6 +128,8 @@ h6 {
 	font-style: italic;
 }
 
+/* main page view transition */
+
 main {
 	view-transition-name: main;
 }
@@ -124,4 +160,11 @@ main {
 	::view-transition-new(*) {
 		animation: none !important;
 	}
+}
+
+/* gallery view transition */
+::view-transition-group(.gallery) {
+	animation-duration: 400ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.2, 1.02);
+	/*animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);*/
 }

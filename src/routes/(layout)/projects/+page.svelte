@@ -58,7 +58,7 @@
 	</i>
 </p>
 
-<div class="filters">
+<div class="filters inter">
 	<div>
 		<span>Project Type</span>
 	</div>

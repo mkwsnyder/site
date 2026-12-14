@@ -12,9 +12,9 @@
 </script>
 
 <!-- TODO: figure out why tabindex isn't working -->
-<div class="ribbon {color}" class:second>
+<div class="ribbon inter {color}" class:second>
 	{#if hidden}
-		<div class="hidden">
+		<div class="label">
 			{@render hidden?.()}
 		</div>
 	{/if}
@@ -47,7 +47,7 @@
 		padding-inline: 0.5em;
 	}
 
-	.hidden {
+	.label {
 		z-index: 1;
 		max-width: 0;
 		overflow: hidden;
@@ -66,7 +66,7 @@
 		max-width: 200px;
 	}
 
-	.ribbon:where(:focus-within, :hover) .hidden {
+	.ribbon:where(:focus-within, :hover) .label {
 		max-width: 20rem;
 		padding-left: 0.75rem;
 

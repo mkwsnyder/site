@@ -239,7 +239,7 @@
 	});
 </script>
 
-<main>
+<main class="georgian">
 	<div class="center">
 		{#if page.status === 404}
 			{#if !cheater}

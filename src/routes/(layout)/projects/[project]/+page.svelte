@@ -14,29 +14,31 @@
 
 <h1>{name}</h1>
 <!-- style:view-transition-name="project-{slug}" -->
-<p><a href={resolve('projects')}>back</a></p>
+<p class="inter"><a href={resolve('projects')}>back</a></p>
 
-<div><b>Date of last activity (approx):</b> {formattedDate}</div>
-<div><b>Status:</b> {status}</div>
-<div><b>Description:</b> {description}</div>
-<div><b>Made with:</b> {madeWith.join(', ')}</div>
-<div><b>Type:</b> {type}</div>
+<div class="inter">
+	<div><b>Date of last activity (approx):</b> {formattedDate}</div>
+	<div><b>Status:</b> {status}</div>
+	<!-- <div><b>Description:</b> {description}</div> -->
+	<div><b>Made with:</b> {madeWith.join(', ')}</div>
+	<div><b>Type:</b> {type}</div>
 
-{#if url}
-	<div><b>URL:</b> <a href={url} target="_blank" rel="external">{url}</a></div>
-{/if}
+	{#if url}
+		<div><b>URL:</b> <a href={url} target="_blank" rel="external">{url}</a></div>
+	{/if}
 
-{#if github}
-	<div>
-		<b>GitHub Repo:</b> <a href={github} target="_blank" rel="external">{github}</a>
-	</div>
-{/if}
+	{#if github}
+		<div>
+			<b>GitHub Repo:</b> <a href={github} target="_blank" rel="external">{github}</a>
+		</div>
+	{/if}
+</div>
 
 <!-- :P -->
 <p>&nbsp;</p>
 
 <p>
-	<i>{data?.description}</i>
+	<i>{description}</i>
 </p>
 
 {@render content()}

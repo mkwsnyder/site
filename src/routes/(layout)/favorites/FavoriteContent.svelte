@@ -6,7 +6,7 @@
 		$props();
 </script>
 
-<div class="metadata">
+<div class="metadata inter">
 	<h3>{name}</h3>
 	<div class="smaller">
 		<div class="entry">

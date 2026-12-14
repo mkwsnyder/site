@@ -11,6 +11,7 @@
 
 	onNavigate((navigation) => {
 		if (!document.startViewTransition) return; // unsupported browsers just navigate normally
+		if (navigation.from?.url.pathname === navigation.to?.url.pathname) return;
 
 		return new Promise((resolve) => {
 			document.startViewTransition(async () => {
@@ -25,7 +26,7 @@
 	<title>{pageTitle([])}</title>
 </svelte:head>
 
-<nav>
+<nav class="inter">
 	<a href={resolve('')}>{homeUrl}</a>
 
 	<div class="sub-nav">
@@ -80,6 +81,15 @@
 		display: flex;
 
 		gap: 2rem;
+	}
+
+	nav a {
+		text-decoration: none;
+		color: white;
+	}
+
+	nav a:hover {
+		color: #ddc3e0;
 	}
 	/*.hide {*/
 	/*	height: 0;*/
