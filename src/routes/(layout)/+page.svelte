@@ -1,9 +1,14 @@
 <script lang="ts">
 	import Polaroid from '#lib/components/Polaroid.svelte';
+	import { pageTitle } from '#lib/utils.ts';
 	import { resolve } from '$app/paths';
 </script>
 
-<!-- <h1>WIP Personal Site</h1> -->
+<svelte:head>
+	<title>{pageTitle([])}</title>
+</svelte:head>
+
+<h1>WIP Personal Site</h1>
 
 <div>
 	<Polaroid
