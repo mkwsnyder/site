@@ -25,7 +25,7 @@
 
 		<a href={resolve('blog')} data-sveltekit-preload-data="hover">blog</a>
 
-		<a href={resolve('gallery')} data-sveltekit-preload-data="hover">gallery</a>
+		<!-- <a href={resolve('gallery')} data-sveltekit-preload-data="hover">gallery</a> -->
 
 		<a href={resolve('recipes')} data-sveltekit-preload-data="hover">recipes</a>
 	</div>
