@@ -1,38 +1,34 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { pageTitle } from '#lib/utils.ts';
+	import { formatDate, pageTitle } from '#lib/utils.ts';
 
 	let { data } = $props();
+	const { name, description, status, type, madeWith, url, github, date, content } = $derived(data);
 
-	const formattedDate = $derived(
-		new Date(data.date).toLocaleDateString('en-US', {
-			month: 'long',
-			year: 'numeric',
-			timeZone: 'UTC',
-		}),
-	);
+	const formattedDate = $derived(formatDate(date));
 </script>
 
 <svelte:head>
-	<title>{pageTitle([data.name, 'Projects'])}</title>
+	<title>{pageTitle([name, 'Projects'])}</title>
 </svelte:head>
 
-<h1>{data.name}</h1>
+<h1>{name}</h1>
+<!-- style:view-transition-name="project-{slug}" -->
 <p><a href={resolve('projects')}>back</a></p>
 
 <div><b>Date of last activity (approx):</b> {formattedDate}</div>
-<div><b>Status:</b> {data.status}</div>
-<div><b>Description:</b> {data.description}</div>
-<div><b>Made with:</b> {data.madeWith.join(', ')}</div>
-<div><b>Type:</b> {data.type}</div>
+<div><b>Status:</b> {status}</div>
+<div><b>Description:</b> {description}</div>
+<div><b>Made with:</b> {madeWith.join(', ')}</div>
+<div><b>Type:</b> {type}</div>
 
-{#if data.url}
-	<div><b>URL:</b> <a href={data.url} target="_blank" rel="external">{data.url}</a></div>
+{#if url}
+	<div><b>URL:</b> <a href={url} target="_blank" rel="external">{url}</a></div>
 {/if}
 
-{#if data.github}
+{#if github}
 	<div>
-		<b>GitHub Repo:</b> <a href={data.github} target="_blank" rel="external">{data.github}</a>
+		<b>GitHub Repo:</b> <a href={github} target="_blank" rel="external">{github}</a>
 	</div>
 {/if}
 
@@ -43,7 +39,7 @@
 	<i>{data?.description}</i>
 </p>
 
-{@render data.content()}
+{@render content()}
 <p><i>More details to come later.</i></p>
 
 <style></style>

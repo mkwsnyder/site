@@ -63,3 +63,11 @@ export function pageTitle(titles: string[] | string) {
 	if (typeof titles == 'string') return [titles, homeUrl].join(' | ');
 	return [...titles, homeUrl].join(' | ');
 }
+
+export function formatDate(date: string) {
+	return new Date(date).toLocaleDateString('en-US', {
+		month: 'long',
+		year: 'numeric',
+		timeZone: 'UTC',
+	});
+}
