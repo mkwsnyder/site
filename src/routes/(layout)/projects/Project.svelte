@@ -49,15 +49,18 @@
 	const colorStatus = $derived(
 		status === 'Shipped' ? 'green' : status === 'In Development' ? 'yellow' : 'red',
 	);
+
+	const slug = $derived(path.split('/').pop()!);
 </script>
 
 <div class="project {className}">
 	<a
 		class="body"
-		href={resolve('/(layout)/projects/[project]', { project: path.split('/').pop()! })}
+		href={resolve('/(layout)/projects/[project]', { project: slug })}
 		data-sveltekit-preload-data="hover"
 	>
 		<h2>{name}</h2>
+		<!-- style:view-transition-name="project-{slug}" -->
 		<p class="description">{description}</p>
 	</a>
 
