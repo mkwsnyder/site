@@ -1,0 +1,8 @@
+/*@import 'tailwindcss';*/
+/* Doing this instead of the bulk tailwind import, otherwise it will import
+Tailwind's "Preflight" CSS reset, which conflicts with the one I already have. */
+
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
