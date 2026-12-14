@@ -14,5 +14,6 @@ export async function load({ params }) {
 		type,
 		url,
 		github,
+		slug: params.project,
 	};
 }
