@@ -11,12 +11,17 @@
 <h1>WIP Personal Site</h1>
 
 <div>
-	<Polaroid
-		class="w-52 float-right rotate-6 translate-x-8"
-		src="https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupt2T1rAYQPdO1yzTJ56jNeERVXrA2ouSp9CGZ"
-		alt="Picrew picture of someone with long hair and a starry jacket."
-		text="Rain (she/they)"
-	/>
+	<div
+		class="float-right rotate-6 hover:rotate-0 translate-x-8 hover:scale-120 transition-transform"
+	>
+		<!-- the transform transition can't be on the polaroid itself because the tailwind classes for transitioning clobber each other -->
+		<Polaroid
+			class="w-52"
+			src="https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupt2T1rAYQPdO1yzTJ56jNeERVXrA2ouSp9CGZ"
+			alt="Picrew picture of someone with long hair and a starry jacket."
+			text="Rain (she/they)"
+		/>
+	</div>
 	<p>
 		Hello, and welcome to my (very) in progress portfolio/everything site. As you can see, it's
 		currently lacking all the niceties you might expect from any decent site (e.g. responsive
