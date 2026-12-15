@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { FavoriteMeta } from '#lib/types.ts';
+	import { changeLightness } from '#lib/utils.ts';
 	import { fly } from 'svelte/transition';
 	import FavoriteContent from './FavoriteContent.svelte';
 	import FavoriteLi from './FavoriteLi.svelte';
@@ -39,7 +40,15 @@
 </script>
 
 <div class="shelf" style="background: {color};">
-	<h2 class="title">{name}</h2>
+	<h2
+		class="title"
+		style="color: {changeLightness(-25, color)}; text-shadow: 1px 1px 1px {changeLightness(
+			10,
+			color,
+		)}"
+	>
+		{name}
+	</h2>
 
 	<div class="shelf-content">
 		{#each favorites as favorite (favorite.name)}
@@ -82,7 +91,7 @@
 					}}
 					out:fly={{ x: 10 * (previousIndex > activeFavorite.placement ? -1 : 1), duration: 200 }} -->
 					<!-- {@render activeFavorite.content()} -->
-					<FavoriteContent {...activeFavorite} />
+					<FavoriteContent {...activeFavorite} {color} />
 				</div>
 			{/key}
 		{/if}

@@ -16,27 +16,27 @@
 	const media: { name: string; color: string; favorites: FavoriteMeta[] }[] = $derived([
 		{
 			name: 'Games',
-			color: '#cb5d5d',
+			color: 'hsl(0, 51%, 58%)', // #cb5d5d
 			favorites: games,
 		},
 		{
 			name: 'Books',
-			color: '#684379',
+			color: 'hsl(281, 29%, 37%)', // #684379
 			favorites: books,
 		},
 		{
 			name: 'Movies',
-			color: '#4e64ba',
+			color: 'hsl(228, 44%, 52%)', // #4e64ba
 			favorites: movies,
 		},
 		{
 			name: 'Shows',
-			color: '#60af60',
+			color: 'hsl(120, 33%, 53%)', // #60af60
 			favorites: shows,
 		},
 		{
 			name: 'Albums',
-			color: '#ada45b',
+			color: 'hsl(53, 33%, 52%)', // #ada45b
 			favorites: albums,
 		},
 	]);

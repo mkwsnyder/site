@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { homeUrl } from './constants';
 import type { Component } from 'svelte';
+import { homeUrl } from './constants';
 
 type MarkdownModule = {
 	// mdsvex's default export is rendered directly by the page, so leave it loose.
@@ -72,4 +72,12 @@ export function formatDate(date: string) {
 		year: 'numeric',
 		timeZone: 'UTC',
 	});
+}
+
+export function changeLightness(delta: number, hslStr: string) {
+	const [hue, saturation, lightness] = hslStr.match(/\d+/g)!.map(Number);
+
+	const newLightness = Math.max(0, Math.min(100, lightness + delta));
+
+	return `hsl(${hue}, ${saturation}%, ${newLightness}%)`;
 }
