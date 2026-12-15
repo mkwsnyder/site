@@ -7,7 +7,7 @@
 
 	let { data } = $props();
 
-	const { name, altText, date, location, image, content, slug } = $derived(data);
+	const { name, altText, date, location, image, slug } = $derived(data);
 
 	const formattedDate = $derived(formatDate(date));
 </script>
@@ -44,7 +44,7 @@
 				{/if}
 			</div>
 
-			{@render content()}
+			<data.content />
 		</div>
 	</div>
 </BreakoutBig>

@@ -2,8 +2,7 @@
 	import type { FavoriteMeta } from '#lib/types.ts';
 	import LinkIcon from '#lib/components/icons/LinkIcon.svelte';
 
-	let { name, description, creator, year, link, placement, image, content }: FavoriteMeta =
-		$props();
+	let { name, creator, year, link, content }: FavoriteMeta = $props();
 </script>
 
 <div class="metadata inter">

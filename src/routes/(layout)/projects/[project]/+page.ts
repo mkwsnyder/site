@@ -1,7 +1,8 @@
+import { type Project } from '#lib/types.js';
 import { fetchMarkdownPage } from '#lib/utils.ts';
 
 export async function load({ params }) {
-	const { default: content, metadata } = await fetchMarkdownPage('projects', params.project);
+	const { content, metadata } = await fetchMarkdownPage<Project>('projects', params.project);
 	const { name, date, madeWith, description, status, type, url, github } = metadata;
 
 	return {

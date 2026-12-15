@@ -3,7 +3,7 @@
 	import { formatDate, pageTitle } from '#lib/utils.ts';
 
 	let { data } = $props();
-	const { name, description, status, type, madeWith, url, github, date, content } = $derived(data);
+	const { name, description, status, type, madeWith, url, github, date } = $derived(data);
 
 	const formattedDate = $derived(formatDate(date));
 </script>
@@ -41,7 +41,7 @@
 	<i>{description}</i>
 </p>
 
-{@render content()}
+<data.content />
 <p><i>More details to come later.</i></p>
 
 <style></style>

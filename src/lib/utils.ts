@@ -1,10 +1,11 @@
 import { error } from '@sveltejs/kit';
 import { homeUrl } from './constants';
+import type { Component } from 'svelte';
 
 type MarkdownModule = {
 	// mdsvex's default export is rendered directly by the page, so leave it loose.
-	default: any;
-	metadata: Record<string, any>;
+	default: Component;
+	metadata: Record<string, unknown>;
 };
 
 // Vite only accepts a static literal here, so glob every markdown route once and
@@ -51,12 +52,13 @@ export async function fetchMarkdownPages<T>(route: string, includeContent = fals
 	);
 }
 
-export async function fetchMarkdownPage(route: string, slug: string) {
+export async function fetchMarkdownPage<T>(route: string, slug: string) {
 	const path = candidatePaths(route, slug).find((candidate) => candidate in markdownFiles);
 
 	if (!path) error(404, `No page found at /${route}/${slug}`);
 
-	return await markdownFiles[path]();
+	const { default: content, metadata } = await markdownFiles[path]();
+	return { content, metadata: metadata as T };
 }
 
 export function pageTitle(titles: string[] | string) {
