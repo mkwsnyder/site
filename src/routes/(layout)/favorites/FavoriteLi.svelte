@@ -4,10 +4,11 @@
 	interface Props {
 		favorite: FavoriteMeta;
 		setActiveFavorite: (favorite: FavoriteMeta) => void;
+		category?: string;
 		// index: number;
 	}
 
-	const { favorite, setActiveFavorite }: Props = $props();
+	const { favorite, setActiveFavorite, category }: Props = $props();
 
 	const { name, image } = $derived(favorite);
 
@@ -26,7 +27,11 @@
 <div>
 	<!-- <a href={path}>{name}</a> -->
 	<div class="pointer" {onclick} {onkeydown} role="button" tabindex="0">
-		<img class="max-w-full" alt={name} src={image} />
+		<img
+			class="w-full object-cover {category === 'Albums' ? 'aspect-square' : 'aspect-2/3'}"
+			alt={name}
+			src={image}
+		/>
 	</div>
 
 	<!-- {@render content()} -->

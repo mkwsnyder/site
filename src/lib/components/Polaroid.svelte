@@ -13,7 +13,7 @@
 	class="flex flex-col p-2 bg-white shadow-md hover:shadow-xl transition-shadow {className}"
 	{...rest}
 >
-	<img class="max-w-full" {src} {alt} />
+	<img class="aspect-square w-full object-cover" {src} {alt} />
 
 	<span class="h-10 text-black content-end caveat text-3xl">
 		{text}

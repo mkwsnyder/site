@@ -1,6 +1,6 @@
 <script lang="ts">
 	import BreakoutBig from '#lib/components/breakout/BreakoutBig.svelte';
-	import { pageTitle } from '#lib/utils.js';
+	import { pageTitle } from '#lib/utils.ts';
 	import { resolve } from '$app/paths';
 	import { navigating } from '$app/state';
 	import { scale, type ScaleParams } from 'svelte/transition';
@@ -22,9 +22,15 @@
 	<div class="flex flex-row gap-2 flex-wrap">
 		{#each gallery as art, i (art.name)}
 			{@const slug = art.path.split('/').pop()!}
-			<a href={resolve('/(layout)/gallery/[slug]', { slug })} data-sveltekit-preload-data="hover">
+			<a
+				class="h-90 bg-neutral-800"
+				href={resolve('/(layout)/gallery/[slug]', { slug })}
+				data-sveltekit-preload-data="hover"
+			>
 				<img
-					class="h-90"
+					class="h-90 w-auto object-cover"
+					width={art.width}
+					height={art.height}
 					src={art.image}
 					alt={art.altText}
 					in:intro|global={{ start: 0.95, opacity: 0, duration: 300, delay: 30 * i + 200 }}
@@ -39,4 +45,7 @@
 </BreakoutBig>
 
 <style>
+	img {
+		flex-grow: ratio;
+	}
 </style>

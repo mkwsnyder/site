@@ -52,7 +52,7 @@
 
 	<div class="shelf-content">
 		{#each favorites as favorite (favorite.name)}
-			<FavoriteLi {favorite} {setActiveFavorite} />
+			<FavoriteLi {favorite} {setActiveFavorite} category={name} />
 		{/each}
 	</div>
 	<!-- {#if activeFavorite?.content}

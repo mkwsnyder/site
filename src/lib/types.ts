@@ -32,4 +32,6 @@ export type GalleryMeta = MarkdownEntry & {
 	date: string;
 	location?: string;
 	image: string;
+	width?: number; // these two don't come from the Markdown file itself, but rather are calculated on build
+	height?: number;
 };
