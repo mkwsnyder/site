@@ -11,18 +11,12 @@
 	}
 </script>
 
-<audio loop bind:paused bind:currentTime>
-	<source
-		src="https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupllflOAgJqby62neDIXRl4Hgu1o5ZWKc9fiML"
-		type="audio/wav"
-	/>
-</audio>
+<audio loop bind:paused bind:currentTime> </audio>
 
 <svelte:head>
 	<title>{pageTitle('???')}</title>
 </svelte:head>
 
-<!-- <div class="text"> -->
 {#if paused}
 	<button class="text" {onclick} transition:fly={{ y: -20, duration: 500 }}>[ click me ]</button>
 {:else}
@@ -30,8 +24,6 @@
 		[ headphones recommended ]
 	</button>
 {/if}
-
-<!-- </div> -->
 
 <style>
 	.text {
