@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Project from './Project.svelte';
 	import { pageTitle } from '#lib/utils.ts';
 	import { flip } from 'svelte/animate';
 	import { quartOut } from 'svelte/easing';
-	import { fly } from 'svelte/transition';
+	import { fade, scale } from 'svelte/transition';
+	import Project from './Project.svelte';
 
 	let { data } = $props();
 
@@ -118,8 +118,8 @@
 		<div
 			animate:flip={{ duration: 300, easing: quartOut }}
 			style:--i={i}
-			in:fly|global={{ y: -20, duration: 300, delay: 30 * i }}
-			out:fly={{ y: 20, duration: 300 }}
+			in:scale|global={{ start: 0.95, opacity: 0, duration: 300 }}
+			out:fade={{ duration: 300 }}
 		>
 			<Project {...props} />
 		</div>
