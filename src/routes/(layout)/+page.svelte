@@ -16,7 +16,7 @@
 	>
 		<!-- the transform transition can't be on the polaroid itself because the tailwind classes for transitioning clobber each other -->
 		<Polaroid
-			class="w-52"
+			class="w-36 md:w-52"
 			src="https://6tfv44zxmv.ufs.sh/f/m2Vjr4arYXupt2T1rAYQPdO1yzTJ56jNeERVXrA2ouSp9CGZ"
 			alt="Picrew picture of someone with long hair and a starry jacket."
 			text="Rain (she/they)"
