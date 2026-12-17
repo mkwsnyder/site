@@ -12,7 +12,7 @@ html {
 
 	interpolate-size: allow-keywords;
 
-	overflow-x: hidden;
+	overflow-x: clip;
 }
 
 .inter {
@@ -37,9 +37,8 @@ html {
 	font-style: normal;
 }
 
-/* for page transitions */
 body {
-	overflow-x: hidden;
+	overflow-x: clip;
 }
 
 /*:root {*/
