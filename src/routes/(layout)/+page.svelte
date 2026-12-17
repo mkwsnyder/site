@@ -12,7 +12,7 @@
 
 <div>
 	<div
-		class="float-right rotate-6 hover:rotate-0 translate-x-8 hover:scale-120 transition-transform"
+		class="float-right rotate-6 hover:rotate-0 translate-x-2 md:translate-x-8 hover:scale-120 transition-transform"
 	>
 		<!-- the transform transition can't be on the polaroid itself because the tailwind classes for transitioning clobber each other -->
 		<Polaroid

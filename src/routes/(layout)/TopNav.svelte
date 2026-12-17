@@ -46,7 +46,7 @@
 {#if showMobileNav}
 	<div
 		class="fixed inset-0 bg-neutral-800 z-100 flex flex-col inter"
-		transition:fade={{ duration: 200, easing: quartOut }}
+		in:fade={{ duration: 200, easing: quartOut }}
 	>
 		<button
 			class="w-24 h-20 self-end text-5xl! cursor-pointer bg-transparent border-none"

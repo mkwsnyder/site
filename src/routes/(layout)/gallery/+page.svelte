@@ -17,7 +17,7 @@
 
 <BreakoutBig>
 	<div class="flex flex-row gap-2 flex-wrap">
-		{#each gallery as art, i (art.name)}
+		{#each gallery as art (art.name)}
 			{@const slug = art.path.split('/').pop()!}
 			<a
 				class="w-full md:w-auto md:h-90 bg-neutral-800"
