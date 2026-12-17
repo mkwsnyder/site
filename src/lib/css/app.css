@@ -11,6 +11,8 @@ html {
 	font-family: 'Noto Serif Georgian', serif;
 
 	interpolate-size: allow-keywords;
+
+	overflow-x: hidden;
 }
 
 .inter {
@@ -70,10 +72,21 @@ input {
 	font-family: 'Inter', sans-serif;
 }
 
+img {
+	color: transparent; /* this is probably technically bad for accessiblity, but because of how I'm loading the images (known sizes) I don't want text to flicker on the screen */
+}
+
+button {
+	cursor: pointer;
+}
+
 /* layout magic */
 /* reference: https://codepen.io/kevinpowell/pen/ExrZrrw */
 .content-grid {
 	--padding-inline: 2rem;
+	@media (width < 48rem) {
+		--padding-inline: 0.5rem;
+	}
 	--content-max-width: 70ch;
 	--breakout-max-width: 80ch;
 	--breakout-big-max-width: 120rem;

@@ -19,18 +19,18 @@
 <BreakoutBig>
 	<p class="inter"><a href={resolve('gallery')}>back</a></p>
 
-	<div class="flex flex-row gap-4">
+	<div class="flex flex-col md:flex-row gap-4">
 		<img
-			class="max-w-2/3"
+			class="md:max-w-2/3 order-2 md:order-1"
 			src={image}
 			alt={altText}
 			style:view-transition-name="gallery-{slug}"
 			style:view-transition-class="gallery"
 		/>
-		<div>
+		<div class="order-1 md:order-2">
 			<h1>{name}</h1>
 
-			<div class="flex gap-4">
+			<div class="flex flex-wrap gap-x-4">
 				<div class="flex gap-2">
 					<CalendarIcon width={16} />
 					<span class="self-center">{formattedDate}</span>
