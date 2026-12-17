@@ -5,9 +5,6 @@
 
 	let { children } = $props();
 
-	// const duration = 150;
-	// const distance = 20;
-
 	onNavigate((navigation) => {
 		if (!document.startViewTransition) return; // unsupported browsers just navigate normally
 		if (navigation.from?.url.pathname === navigation.to?.url.pathname) return;
@@ -27,27 +24,7 @@
 
 <TopNav />
 
-<!-- {#key data.currentRoute} -->
-<main class="content-grid">
-	<!-- in:fly={{ duration, delay: duration, x: -distance }} -->
-	<!-- out:fly={{ duration, x: distance }} -->
+<!-- TODO: css reset is requiring the !important which is annoying -->
+<main class="content-grid my-2! md:my-8!">
 	{@render children()}
 </main>
-
-<!-- {/key} -->
-
-<!--<div class="hide">-->
-<!--	<div id="test">-->
-<!--		{#each Array(100) as _}-->
-<!--			this site isn't done yet.&nbsp;-->
-<!--		{/each}-->
-<!--	</div>-->
-<!--</div>-->
-
-<!--<div class="fake-body"></div>-->
-
-<style>
-	main {
-		padding-block: 2rem;
-	}
-</style>
